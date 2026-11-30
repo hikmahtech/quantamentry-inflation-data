@@ -1,9 +1,9 @@
 rank,country,iso3,cum_3y_pct,against_100_line,yoy_pct,month
 1,Argentina,ARG,412.2,above 100%,33.13,2026-10
-2,Iran,IRN,254.1,above 100%,88.96,2026-08
+2,Iran,IRN,268.9,above 100%,88.66,2026-10
 3,Turkey,TUR,158.3,above 100%,29.73,2026-09
 4,Malawi,MWI,106.3,above 100%,19.39,2026-09
-5,Haiti,HTI,98.3,70% to 100%,16.98,2026-08
+5,Haiti,HTI,96.3,70% to 100%,16.39,2026-09
 6,Nigeria,NGA,87.8,70% to 100%,15.39,2026-08
 7,Lebanon,LBN,79.8,70% to 100%,16.66,2026-08
 8,Burundi,BDI,71.9,70% to 100%,7.51,2026-09
@@ -23,7 +23,7 @@ rank,country,iso3,cum_3y_pct,against_100_line,yoy_pct,month
 22,Rwanda,RWA,26.5,below 70%,20.05,2026-09
 23,Pakistan,PAK,24.7,below 70%,9.61,2026-10
 24,Russia,RUS,24.7,below 70%,6.32,2026-09
-25,Romania,ROU,22.6,below 70%,6.17,2026-08
+25,Romania,ROU,22.6,below 70%,6.61,2026-09
 26,Belarus,BLR,18.5,below 70%,4.31,2026-09
 27,Colombia,COL,18.3,below 70%,6.28,2026-09
 28,Tunisia,TUN,18.3,below 70%,5.63,2026-09
@@ -33,60 +33,60 @@ rank,country,iso3,cum_3y_pct,against_100_line,yoy_pct,month
 32,Botswana,BWA,15.2,below 70%,9.35,2026-08
 33,Uruguay,URY,15,below 70%,4.55,2026-08
 34,Brazil,BRA,14.9,below 70%,4.58,2026-09
-35,Lesotho,LSO,13.8,below 70%,2.57,2026-08
+35,Mauritius,MUS,13.9,below 70%,5.84,2026-10
 36,Bulgaria,BGR,13.7,below 70%,6.04,2026-10
 37,Mauritania,MRT,13.5,below 70%,8.98,2026-08
 38,Estonia,EST,13.4,below 70%,4.21,2026-10
-39,Chile,CHL,13.2,below 70%,4.52,2026-10
-40,Mauritius,MUS,13.1,below 70%,5.1,2026-09
-41,Namibia,NAM,13,below 70%,4.41,2026-07
-42,Dominican Republic,DOM,12.6,below 70%,5.11,2026-09
-43,Poland,POL,12.4,below 70%,3.92,2026-09
-44,Somalia,SOM,12.4,below 70%,6.66,2026-07
-45,Mexico,MEX,12.3,below 70%,3.49,2026-09
-46,South Africa,ZAF,12.1,below 70%,4.55,2026-09
-47,Algeria,DZA,12,below 70%,10.07,2026-09
-48,Uganda,UGA,12,below 70%,4.56,2026-09
-49,Georgia,GEO,11.7,below 70%,5.85,2026-10
-50,Montenegro,MNE,11.5,below 70%,5.19,2026-09
-51,Vietnam,VNM,11.5,below 70%,5.08,2026-09
-52,Bosnia and Herzegovina,BIH,11.3,below 70%,5.97,2026-09
-53,Tajikistan,TJK,11.3,below 70%,4.06,2026-07
-54,Tanzania,TZA,11.3,below 70%,4.31,2026-08
+39,Lesotho,LSO,13.3,below 70%,3.54,2026-10
+40,Chile,CHL,13.2,below 70%,4.52,2026-10
+41,India,IND,13.1,below 70%,5.54,2026-09
+42,Namibia,NAM,13,below 70%,4.41,2026-07
+43,Dominican Republic,DOM,12.6,below 70%,5.11,2026-09
+44,Uganda,UGA,12.6,below 70%,5.76,2026-10
+45,Poland,POL,12.4,below 70%,3.92,2026-09
+46,Somalia,SOM,12.4,below 70%,6.66,2026-07
+47,Mexico,MEX,12.3,below 70%,3.49,2026-09
+48,South Africa,ZAF,12.1,below 70%,4.55,2026-09
+49,Algeria,DZA,12,below 70%,10.07,2026-09
+50,Georgia,GEO,11.7,below 70%,5.85,2026-10
+51,Montenegro,MNE,11.5,below 70%,5.19,2026-09
+52,Vietnam,VNM,11.5,below 70%,5.08,2026-09
+53,Bosnia and Herzegovina,BIH,11.3,below 70%,5.97,2026-09
+54,Tanzania,TZA,11.2,below 70%,4.25,2026-10
 55,Philippines,PHL,11.1,below 70%,7.16,2026-09
-56,Guyana,GUY,11,below 70%,3.37,2026-09
-57,Croatia,HRV,10.9,below 70%,4.74,2026-09
-58,Belgium,BEL,10.8,below 70%,5.26,2026-10
-59,United Kingdom,GBR,10.7,below 70%,3.67,2026-09
-60,Netherlands,NLD,10.5,below 70%,3.38,2026-09
-61,Paraguay,PRY,10.4,below 70%,1.72,2026-09
-62,Slovakia,SVK,10.4,below 70%,3.14,2026-09
-63,Norway,NOR,10.3,below 70%,3.42,2026-09
-64,Greece,GRC,10.2,below 70%,5.05,2026-09
-65,India,IND,10.2,below 70%,4.44,2026-07
-66,Austria,AUT,9.7,below 70%,3.6,2026-09
-67,Spain,ESP,9.7,below 70%,4.92,2026-09
+56,United Kingdom,GBR,11.1,below 70%,3.66,2026-10
+57,Guyana,GUY,11,below 70%,3.37,2026-09
+58,Croatia,HRV,10.9,below 70%,4.74,2026-09
+59,Belgium,BEL,10.8,below 70%,5.26,2026-10
+60,Tajikistan,TJK,10.8,below 70%,3.97,2026-10
+61,Netherlands,NLD,10.5,below 70%,3.38,2026-09
+62,Paraguay,PRY,10.4,below 70%,1.72,2026-09
+63,Slovakia,SVK,10.4,below 70%,3.14,2026-09
+64,Norway,NOR,10.3,below 70%,3.42,2026-09
+65,Greece,GRC,10.2,below 70%,5.05,2026-09
+66,Spain,ESP,9.7,below 70%,4.92,2026-09
+67,Austria,AUT,9.6,below 70%,3.5,2026-10
 68,North Macedonia,MKD,9.5,below 70%,2.57,2026-08
 69,Republic of Congo,COG,9.1,below 70%,4.41,2026-08
 70,Hungary,HUN,9,below 70%,1.54,2026-09
 71,Armenia,ARM,8.9,below 70%,4.32,2026-09
 72,Latvia,LVA,8.9,below 70%,3.17,2026-09
-73,Belize,BLZ,8.5,below 70%,4.31,2026-08
-74,Guatemala,GTM,8.4,below 70%,4.68,2026-09
-75,Portugal,PRT,8.4,below 70%,3.03,2026-07
-76,Indonesia,IDN,7.9,below 70%,3.23,2026-10
-77,Japan,JPN,7.8,below 70%,2.23,2026-09
-78,Czechia,CZE,7.6,below 70%,2.51,2026-09
-79,Ireland,IRL,7.6,below 70%,4.06,2026-09
-80,Albania,ALB,7.5,below 70%,3.15,2026-10
-81,Canada,CAN,7.3,below 70%,3.09,2026-09
-82,Germany,DEU,7.3,below 70%,2.76,2026-10
-83,Israel,ISR,7.2,below 70%,1.06,2026-10
-84,Mali,MLI,7,below 70%,3.37,2026-09
-85,Peru,PER,7,below 70%,4.06,2026-08
-86,Benin,BEN,6.9,below 70%,1.95,2026-09
-87,Cabo Verde,CPV,6.9,below 70%,3.49,2026-10
-88,Iraq,IRQ,6.7,below 70%,3.81,2026-09
+73,Iraq,IRQ,8.8,below 70%,6.24,2026-10
+74,Belize,BLZ,8.5,below 70%,4.31,2026-08
+75,Guatemala,GTM,8.4,below 70%,4.68,2026-09
+76,Portugal,PRT,8.4,below 70%,3.03,2026-07
+77,Indonesia,IDN,7.9,below 70%,3.23,2026-10
+78,Japan,JPN,7.8,below 70%,2.23,2026-09
+79,Czechia,CZE,7.6,below 70%,2.51,2026-09
+80,Ireland,IRL,7.6,below 70%,4.06,2026-09
+81,Albania,ALB,7.5,below 70%,3.15,2026-10
+82,Canada,CAN,7.3,below 70%,3.09,2026-09
+83,Germany,DEU,7.3,below 70%,2.76,2026-10
+84,Israel,ISR,7.2,below 70%,1.06,2026-10
+85,Mali,MLI,7,below 70%,3.37,2026-09
+86,Peru,PER,7,below 70%,4.06,2026-08
+87,Benin,BEN,6.9,below 70%,1.95,2026-09
+88,Cabo Verde,CPV,6.9,below 70%,3.49,2026-10
 89,South Korea,KOR,6.6,below 70%,2.82,2026-10
 90,Luxembourg,LUX,6.5,below 70%,2.65,2026-10
 91,Slovenia,SVN,6.5,below 70%,3.33,2026-10
@@ -96,10 +96,10 @@ rank,country,iso3,cum_3y_pct,against_100_line,yoy_pct,month
 95,Burkina Faso,BFA,5.7,below 70%,3.64,2026-09
 96,Saudi Arabia,SAU,5.7,below 70%,1.87,2026-09
 97,France,FRA,5.4,below 70%,3.07,2026-09
-98,Hong Kong,HKG,5.3,below 70%,1.65,2026-08
-99,Malaysia,MYS,5.2,below 70%,1.92,2026-10
-100,Oman,OMN,5,below 70%,3.38,2026-08
-101,Togo,TGO,5,below 70%,2.36,2026-09
+98,Malaysia,MYS,5.2,below 70%,1.92,2026-10
+99,Oman,OMN,5,below 70%,3.38,2026-08
+100,Togo,TGO,5,below 70%,2.36,2026-09
+101,Hong Kong,HKG,4.8,below 70%,2.19,2026-10
 102,Singapore,SGP,4.8,below 70%,2.2,2026-09
 103,El Salvador,SLV,4.6,below 70%,3.6,2026-09
 104,Bahamas,BHS,4.4,below 70%,3.64,2026-07
@@ -107,7 +107,7 @@ rank,country,iso3,cum_3y_pct,against_100_line,yoy_pct,month
 106,Finland,FIN,3.9,below 70%,2.53,2026-09
 107,Cyprus,CYP,3.7,below 70%,3.69,2026-09
 108,Sweden,SWE,3.7,below 70%,1.15,2026-09
-109,Bahrain,BHR,3.1,below 70%,2.93,2026-08
+109,Bahrain,BHR,3.6,below 70%,3.15,2026-09
 110,Senegal,SEN,3,below 70%,1.02,2026-09
 111,Panama,PAN,2.5,below 70%,2.66,2026-09
 112,Trinidad and Tobago,TTO,2.3,below 70%,0.56,2026-07

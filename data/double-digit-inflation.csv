@@ -1,13 +1,13 @@
 rank,country,iso3,yoy_pct,cum_3y_pct,month
-1,Iran,IRN,88.96,254.1,2026-08
+1,Iran,IRN,88.66,268.9,2026-10
 2,Argentina,ARG,33.13,412.2,2026-10
 3,Turkey,TUR,29.73,158.3,2026-09
 4,Rwanda,RWA,20.05,26.5,2026-09
 5,Malawi,MWI,19.39,106.3,2026-09
 6,Sierra Leone,SLE,18.92,45.2,2026-10
-7,Haiti,HTI,16.98,98.3,2026-08
-8,Lebanon,LBN,16.66,79.8,2026-08
-9,Libya,LBY,16.65,,2026-09
+7,Lebanon,LBN,16.66,79.8,2026-08
+8,Libya,LBY,16.65,,2026-09
+9,Haiti,HTI,16.39,96.3,2026-09
 10,Nigeria,NGA,15.39,87.8,2026-08
 11,Ethiopia,ETH,15.09,53.2,2026-08
 12,Mongolia,MNG,13.42,31.9,2026-10
